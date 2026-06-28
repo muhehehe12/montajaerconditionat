@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Alin Instalator — Instalații Sanitare, Termice & AC</title>
+    <!-- Import font clasic, normal și profesional -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* DESIGN PREMIUM CLASIC CORPORATE - INSPIRAT DIN CONFIGURAȚIA IMAGINII */
+        * { 
+            box-sizing: border-box; 
+            margin: 0; 
+            padding: 0; 
+            font-family: 'Inter', Arial, sans-serif; 
+        }
+        
+        :root {
+            --bg-main: #f8fafc;
+            --bg-card: #ffffff;
+            --navy-blue: #0f2d59; /* Albastru închis din imagine */
+            --light-blue: #1e40af; /* Albastru regal */
+            --accent-yellow: #facc15; /* Galben intens pentru insigne */
+            --text-dark: #1e293b;
+            --text-muted: #64748b;
+            --border-color: #cbd5e1;
+        }
+
+        body {
+            background-color: var(--bg-main);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        a { text-decoration: none; color: inherit; }
+
+        /* HEADER / NAVBAR CLASIC */
+        .navbar {
+            background: #ffffff;
+            border-bottom: 3px solid var(--navy-blue);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1.2rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--navy-blue);
+            text-transform: uppercase;
+            letter-spacing: -0.5px;
+        }
+        
+        .logo span { color: var(--light-blue); }
+        
+        .nav-cta {
+            background: var(--navy-blue);
+            color: #fff;
+            padding: 0.7rem 1.5rem;
+            border-radius: 6px;
+            font-weight: 700;
+            transition: 0.2s;
+        }
+        
+        .nav-cta:hover {
+            background: var(--light-blue);
+        }
+
+        /* HERO REPLICAT DUPĂ COMPRESIUNEA VIZUALĂ: STÂNGA TEXT | DREAPTA IMAGINE */
+        .hero {
+            padding: 5rem 2rem;
+            background: #ffffff;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 3rem;
+        }
+
+        .hero-text {
+            flex: 1.2;
+        }
+        
+        .hero-badge-container {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-badge {
+            background: var(--accent-yellow);
+            color: #000;
+            padding: 0.4rem 1rem;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            font-weight: 800;
+            text-transform: uppercase;
+        }
+
+        .emergency-badge {
+            background: #ef4444;
+            color: #fff;
+            padding: 0.4rem 1rem;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            font-weight: 800;
+            text-transform: uppercase;
+        }
+        
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            line-height: 1.15;
+            margin-bottom: 1.5rem;
+            color: var(--navy-blue);
+        }
+        
+        .hero p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+        }
+        
+        .hero-actions {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        /* REPLICĂ CASETA INFORMAȚIONALĂ DIN DREAPTA */
+        .hero-info-box {
+            flex: 0.8;
+            background: var(--bg-main);
+            border: 2px solid var(--navy-blue);
+            border-radius: 8px;
+            padding: 2.5rem;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.03);
+        }
+
+        .info-box-title {
+            font-weight: 800;
+            color: var(--navy-blue);
+            font-size: 1.3rem;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid var(--accent-yellow);
+            padding-bottom: 0.5rem;
+        }
+        
+        /* BUTOANE CLASICE DREPTE */
+        .btn {
+            padding: 1rem 2rem;
+            border-radius: 6px;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: all 0.2s ease;
+            cursor: pointer;
+            border: none;
+            text-transform: uppercase;
+        }
+        
+        .btn-primary {
+            background: var(--navy-blue);
+            color: #fff;
+        }
+        
+        .btn-primary:hover {
+            background: var(--light-blue);
+        }
+        
+        .btn-secondary {
+            background: #ef4444;
+            color: #fff;
+        }
+        
+        .btn-secondary:hover {
+            background: #dc2626;
+        }
+
+        /* SECȚIUNI DE SERVICII - STÂNGA TEXT | DREAPTA IMAGINE OGLINDĂ */
+        section {
+            padding: 5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 4rem;
+            border-bottom: 3px solid var(--navy-blue);
+            padding-bottom: 1rem;
+        }
+        
+        .section-title h2 {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--navy-blue);
+            text-transform: uppercase;
+        }
+
+        .service-row {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 4rem;
+            margin-bottom: 4rem;
+            background: var(--bg-card);
+            padding: 2.5rem;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+        }
+
+        .service-row.reverse {
+            flex-direction: row-reverse;
+        }
+
+        .service-info {
+            flex: 1.2;
+        }
+
+        .service-info h3 {
+            font-size: 1.6rem;
+            color: var(--navy-blue);
+            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+            font-weight: 700;
+            border-left: 5px solid var(--light-blue);
+            padding-left: 10px;
+        }
+
+        .service-img-placeholder {
+            flex: 0.8;
+            height: 300px;
+            border-radius: 6px;
+            background-size: cover;
+            background-position: center;
+            border: 1px solid var(--border-color);
+        }
+
+        .img-sanitare { background-image: url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=800&auto=format&fit=crop'); }
+        .img-climatizare { background-image: url('https://images.unsplash.com/photo-1621905251189-08b45d6a269e?q=80&w=800&auto=format&fit=crop'); }
+
+        .features-list {
+            list-style: none;
+        }
+        
+        .features-list li {
+            margin-bottom: 0.8rem;
+            font-size: 1.05rem;
+            color: var(--text-dark);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 500;
+        }
+        
+        .features-list li::before {
+            content: "✓";
+            color: var(--light-blue);
+            font-weight: 900;
+            font-size: 1.1rem;
+        }
+
+        /* BANDĂ TRUST CU CARACTERISTICI */
+        .trust-banner {
+            background: var(--navy-blue);
+            color: #fff;
+            padding: 2.5rem 2rem;
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 2rem;
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .trust-item h4 {
+            color: var(--accent-yellow);
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            margin-bottom: 0.3rem;
+            font-weight: 800;
+        }
+
+        .trust-item p {
+            font-size: 0.95rem;
+            color: #e2e8f0;
+        }
+
+        /* BULINĂ PLUTITOARE FIXĂ DOAR WHATSAPP (FĂRĂ BARĂ JOS) */
+        .whatsapp-bubble {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 9999;
+            background: #25D366;
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
+            transition: transform 0.2s;
+        }
+        
+        .whatsapp-bubble:hover {
+            transform: scale(1.1);
+        }
+
+        .whatsapp-bubble svg {
+            width: 35px;
+            height: 35px;
+            fill: #fff;
+        }
+
+        /* BANDĂ GALBENĂ JOS - CONFORTUL ESTE PRIORITATEA */
+        .footer-banner {
+            background: var(--accent-yellow);
+            color: #000;
+            text-align: center;
+            padding: 1.5rem 1rem;
+            font-weight: 800;
+            font-size: 1.3rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            border-top: 1px solid #e2e8f0;
+        }
+
+        /* SUBSOL CLASIC */
+        footer {
+            background: #ffffff;
+            padding: 4rem 2rem 3rem 2rem;
+            border-top: 1px solid var(--border-color);
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* RESPONSIVITATE PENTRU MOBIL */
+        @media (max-width: 992px) {
+            .hero-container, .service-row, .service-row.reverse { flex-direction: column; }
+            .service-img-placeholder { width: 100%; height: 250px; }
+            .hero-info-box { width: 100%; }
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            section { padding: 3rem 1rem; }
+            .whatsapp-bubble { bottom: 20px; right: 20px; width: 60px; height: 60px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- BARA DE NAVIGARE -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Alin<span>Instalator</span></div>
+            <a href="tel:+40767670704" class="nav-cta">0767 670 704</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION (TEXT STÂNGA | CASETA DETALII DREAPTA) -->
+    <header class="hero">
+        <div class="hero-container">
+            <div class="hero-text">
+                <div class="hero-badge-container">
+                    <span class="hero-badge">11 ani de experiență</span>
+                    <span class="emergency-badge">URGENȚE NON-STOP</span>
+                </div>
+                <h1>Instalator Profesionist <br>Sanitare, Termice & AC</h1>
+                <p>Ofer servicii complete pentru apartamente, case și spații comerciale în București și zonele limitrofe. Asigur intervenție rapidă, prețuri corecte și transparență totală.</p>
+                <div class="hero-actions">
+                    <a href="tel:+40767670704" class="btn btn-primary">Apelează Acum</a>
+                    <a href="tel:+40767670704" class="btn btn-secondary">Urgență Avarie</a>
+                </div>
+            </div>
+            
+            <!-- CASETA REPLICATĂ DUPĂ MODELUL DIN IMAGINEA DE REFERINȚĂ -->
+            <div class="hero-info-box">
+                <div class="info-box-title">Garanții Servicii</div>
+                <ul class="features-list" style="margin-bottom: 0;">
+                    <li style="margin-bottom: 0.6rem;">Peste 10 ani de experiență reală</li>
+                    <li style="margin-bottom: 0.6rem;">Garanție pentru toate lucrările</li>
+                    <li style="margin-bottom: 0.6rem;">Chitanță emisă pe serviciu</li>
+                    <li style="margin-bottom: 0.6rem;">Prețuri corecte și transparente</li>
+                    <li>Seriozitate și promptitudine</li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECȚIUNE COMPONENTĂ DE ÎNCREDERE -->
+    <section style="padding-bottom: 0; padding-top: 4rem;">
+        <div class="trust-banner">
+            <div class="trust-item">
+                <h4>Profesionalism</h4>
+                <p>Lucrări executate corect</p>
+            </div>
+            <div class="trust-item">
+                <h4>Garanție</h4>
+                <p>Siguranță post-intervenție</p>
+            </div>
+            <div class="trust-item">
+                <h4>Prețuri Corecte</h4>
+                <p>Fără costuri ascunse</p>
+            </div>
+            <div class="trust-item">
+                <h4>Seriozitate</h4>
+                <p>Respectarea programărilor</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- LISTĂ DETALIATĂ SERVICII (TEXT STÂNGA | IMAGINE DREAPTA) -->
+    <section id="servicii">
+        <div class="section-title">
+            <h2>Instalații Sanitare & Termice</h2>
+        </div>
+
+        <!-- RECONSTRUCȚIE RÂND: SANITARE -->
+        <div class="service-row">
+            <div class="service-info">
+                <h3>Intervenții Sanitare Complete</h3>
+                <ul class="features-list">
+                    <li>Montaj și reparații instalații sanitare de apă și canalizare</li>
+                    <li>Montaj obiecte sanitare: vase WC, lavoare, chiuvete, baterii</li>
+                    <li>Instalare cabine de duș, căzi și boilere electrice</li>
+                    <li>Desfundări conducte și remediere rapidă scurgeri</li>
+                    <li>Înlocuire, izolare și reparare țevi / conducte sparte</li>
+                    <li>Montaj și întreținere hidrofoare profesionale</li>
+                </ul>
+            </div>
+            <div class="service-img-placeholder img-sanitare"></div>
+        </div>
+
+        <!-- RECONSTRUCȚIE RÂND: CLIMATIZARE & TERMICE -->
+        <div class="service-row reverse">
+            <div class="service-info">
+                <h3>Climatizare & Sisteme Termice</h3>
+                <ul class="features-list">
+                    <li>Montaj aparate de aer condiționat profesionale</li>
+                    <li>Încărcare, completare freon și diagnosticare pierderi AC</li>
+                    <li>Service, igienizare și întreținere periodică sisteme climatizare</li>
+                    <li>Montaj, revizii și întreținere centrale termice (gaz/lemn)</li>
+                    <li>Montaj și înlocuire calorifere / radiatoare metalice</li>
+                    <li>Sisteme moderne de încălzire în pardoseală</li>
+                </ul>
+            </div>
+            <div class="service-img-placeholder img-climatizare"></div>
+        </div>
+    </section>
+
+    <!-- BULINĂ PLUTITOARE FIXĂ DOAR PENTRU WHATSAPP (CONFORM CERINȚEI) -->
+    <a href="https://wa.me/40767670704" class="whatsapp-bubble" target="_blank" rel="noopener" aria-label="Contact WhatsApp">
+        <svg viewBox="0 0 32 32">
+            <path d="M16 2a13 13 0 0 0-11.26 19.53L3 29l7.69-2A13 13 0 1 0 16 2zm6.75 18.77c-.28.78-1.42 1.42-2 1.48s-1.15.22-3.83-.84A15 15 0 0 1 12 16.58c-1.15-1.52-1.87-3.32-1.87-5.18a5.52 5.52 0 0 1 1.63-4c.26-.26.57-.33.77-.33h.53c.18 0 .42 0 .63.48l1.24 3c.09.22.14.47 0 .74l-.53.66c-.15.18-.32.38-.13.7a9.35 9.35 0 0 0 1.68 2.08 8.65 8.65 0 0 0 2.47 1.52c.34.17.54.14.74-.09l.78-1c.21-.26.47-.21.73-.11l3.12 1.46c.26.12.43.25.49.36a1.44 1.44 0 0 1-.1.73z"/>
+        </svg>
+    </a>
+
+    <!-- BANDĂ ATENȚIE PRE-FOOTER (DIN IMAGINEA DE REFERINȚĂ) -->
+    <div class="footer-banner">
+        Confortul dumneavoastră este prioritatea noastră!
+    </div>
+
+    <!-- SUBSOL -->
+    <footer>
+        <p style="font-weight: 700; color: var(--navy-blue); margin-bottom: 0.4rem;">Alin — Instalator Profesionist</p>
+        <p style="margin-bottom: 1.5rem;">Telefon Asistență Tehnică: 0767 670 704</p>
+        <p style="font-size: 0.85rem;">&copy; 2026 Toate drepturile rezervate. Intervenții tehnice, reparații și amenajări interioare prestate în regim privat în București și județul Ilfov.</p>
+    </footer>
+
+</body>
+</html>
